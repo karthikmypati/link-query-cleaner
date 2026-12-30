@@ -1,0 +1,9 @@
+{
+  "drop": [
+    "ref",
+    "utm_source"
+  ],
+  "links": [
+    "https://example.org/?Ref=x&a=1&a=2#top"
+  ]
+}
